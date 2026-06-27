@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - HOSPITAL_API_BASE_URL=https://hospital-directory.onrender.com
+      - HTTP_TIMEOUT_SECONDS=30
+    restart: unless-stopped
